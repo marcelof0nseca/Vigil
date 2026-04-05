@@ -17,9 +17,15 @@ function AppShell({ role, setRole, roleConfig }) {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <div>
-          <p className="eyebrow">Vigil Dispatch</p>
-          <h1>Centro Operacional</h1>
+        <div className="brand-lockup">
+          <div className="brand-lockup__logo">
+            <img src="/vigil-logo.png" alt="Vigil" />
+          </div>
+
+          <div className="brand-lockup__copy">
+            <p className="eyebrow">Despacho operacional</p>
+            <h1>Centro Operacional</h1>
+          </div>
         </div>
 
         <div className="topbar__status">
