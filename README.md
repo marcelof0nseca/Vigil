@@ -1,4 +1,13 @@
-# Vigil
+
+<p align="center">
+  <img src="frontend/public/vigil-logo.png" alt="Logo da Vigil" width="220" />
+</p>
+
+<p align="center">
+  <strong>Plataforma de gestão de ocorrências para segurança privada</strong>
+</p>
+
+---
 
 Plataforma SaaS mobile-first para gestão de ocorrências em segurança privada, inspirada em uma operação de despacho em tempo real. O objetivo do projeto é transformar comunicação dispersa por rádio, telefone e mensagens em um fluxo operacional estruturado, rastreável e rápido.
 
